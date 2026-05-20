@@ -1,0 +1,410 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D3F0A1B32C5000000000001 /* LearnEnglishApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1B22C5000000000002 /* LearnEnglishApp.swift */; };
+		D3F0A1B52C5000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1B42C5000000000004 /* ContentView.swift */; };
+		D3F0A1B72C5000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D3F0A1B62C5000000000006 /* Assets.xcassets */; };
+		D3F0A1B92C5000000000007 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D3F0A1B82C5000000000008 /* Preview Assets.xcassets */; };
+		D3F0A1BD2C5000000000010 /* Word.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1BC2C5000000000011 /* Word.swift */; };
+		D3F0A1BF2C5000000000012 /* DeepSeekAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1BE2C5000000000013 /* DeepSeekAPIService.swift */; };
+		D3F0A1C12C5000000000014 /* PronunciationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1C02C5000000000015 /* PronunciationService.swift */; };
+		D3F0A1C32C5000000000016 /* WordValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1C22C5000000000017 /* WordValidator.swift */; };
+		D3F0A1C52C5000000000018 /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1C42C5000000000019 /* PersistenceService.swift */; };
+		D3F0A1C72C5000000000020 /* WordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1C62C5000000000021 /* WordViewModel.swift */; };
+		D3F0A1C92C5000000000022 /* WordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1C82C5000000000023 /* WordDetailView.swift */; };
+		D3F0A1CB2C5000000000024 /* SelectionMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F0A1CA2C5000000000025 /* SelectionMonitor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D3F0A1AF2C5000000000001 /* LearnEnglish.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LearnEnglish.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D3F0A1B22C5000000000002 /* LearnEnglishApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnEnglishApp.swift; sourceTree = "<group>"; };
+		D3F0A1B42C5000000000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D3F0A1B62C5000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D3F0A1B82C5000000000008 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D3F0A1BC2C5000000000011 /* Word.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Word.swift; sourceTree = "<group>"; };
+		D3F0A1BE2C5000000000013 /* DeepSeekAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSeekAPIService.swift; sourceTree = "<group>"; };
+		D3F0A1C02C5000000000015 /* PronunciationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PronunciationService.swift; sourceTree = "<group>"; };
+		D3F0A1C22C5000000000017 /* WordValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordValidator.swift; sourceTree = "<group>"; };
+		D3F0A1C42C5000000000019 /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		D3F0A1C62C5000000000021 /* WordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordViewModel.swift; sourceTree = "<group>"; };
+		D3F0A1C82C5000000000023 /* WordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordDetailView.swift; sourceTree = "<group>"; };
+		D3F0A1CA2C5000000000025 /* SelectionMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionMonitor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D3F0A1AC2C5000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D3F0A1A62C5000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1B12C5000000000001 /* LearnEnglish */,
+				D3F0A1AA2C5000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D3F0A1AA2C5000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1AF2C5000000000001 /* LearnEnglish.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D3F0A1B12C5000000000001 /* LearnEnglish */ = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1B22C5000000000002 /* LearnEnglishApp.swift */,
+				D3F0A1B42C5000000000004 /* ContentView.swift */,
+				D3F0A1B62C5000000000006 /* Assets.xcassets */,
+				D3F0A1B82C5000000000008 /* Preview Assets.xcassets */,
+				D3F0A1BA2C5000000000009 /* Models */,
+				D3F0A1CE2C5000000000026 /* Services */,
+				D3F0A1D22C5000000000027 /* Utils */,
+				D3F0A1D42C5000000000028 /* ViewModels */,
+				D3F0A1D62C5000000000029 /* Views */,
+			);
+			path = LearnEnglish;
+			sourceTree = "<group>";
+		};
+		D3F0A1BA2C5000000000009 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1BC2C5000000000011 /* Word.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D3F0A1CE2C5000000000026 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1BE2C5000000000013 /* DeepSeekAPIService.swift */,
+				D3F0A1C02C5000000000015 /* PronunciationService.swift */,
+				D3F0A1C42C5000000000019 /* PersistenceService.swift */,
+				D3F0A1CA2C5000000000025 /* SelectionMonitor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D3F0A1D22C5000000000027 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1C22C5000000000017 /* WordValidator.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		D3F0A1D42C5000000000028 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1C62C5000000000021 /* WordViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D3F0A1D62C5000000000029 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D3F0A1C82C5000000000023 /* WordDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D3F0A1AE2C5000000000001 /* LearnEnglish */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3F0A1C12C5000000000001 /* Build configuration list for PBXNativeTarget "LearnEnglish" */;
+			buildPhases = (
+				D3F0A1AB2C5000000000001 /* Sources */,
+				D3F0A1AC2C5000000000001 /* Frameworks */,
+				D3F0A1AD2C5000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LearnEnglish;
+			productName = LearnEnglish;
+			productReference = D3F0A1AF2C5000000000001 /* LearnEnglish.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3F0A1A72C5000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D3F0A1AE2C5000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = D3F0A1AA2C5000000000001 /* Build configuration list for PBXProject "LearnEnglish" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D3F0A1A62C5000000000001;
+			productRefGroup = D3F0A1AA2C5000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D3F0A1AE2C5000000000001 /* LearnEnglish */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D3F0A1AD2C5000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3F0A1B92C5000000000007 /* Preview Assets.xcassets in Resources */,
+				D3F0A1B72C5000000000005 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D3F0A1AB2C5000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3F0A1BD2C5000000000010 /* Word.swift in Sources */,
+				D3F0A1BF2C5000000000012 /* DeepSeekAPIService.swift in Sources */,
+				D3F0A1C12C5000000000014 /* PronunciationService.swift in Sources */,
+				D3F0A1C32C5000000000016 /* WordValidator.swift in Sources */,
+				D3F0A1C52C5000000000018 /* PersistenceService.swift in Sources */,
+				D3F0A1C72C5000000000020 /* WordViewModel.swift in Sources */,
+				D3F0A1C92C5000000000022 /* WordDetailView.swift in Sources */,
+				D3F0A1CB2C5000000000024 /* SelectionMonitor.swift in Sources */,
+				D3F0A1B52C5000000000003 /* ContentView.swift in Sources */,
+				D3F0A1B32C5000000000001 /* LearnEnglishApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D3F0A1BF2C5000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D3F0A1C02C5000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D3F0A1C22C5000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LearnEnglish/LearnEnglish.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LearnEnglish/Preview Assets.xcassets\"";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LearnEnglish;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D3F0A1C32C5000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LearnEnglish/LearnEnglish.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LearnEnglish/Preview Assets.xcassets\"";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LearnEnglish;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D3F0A1AA2C5000000000001 /* Build configuration list for PBXProject "LearnEnglish" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3F0A1BF2C5000000000001 /* Debug */,
+				D3F0A1C02C5000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D3F0A1C12C5000000000001 /* Build configuration list for PBXNativeTarget "LearnEnglish" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3F0A1C22C5000000000001 /* Debug */,
+				D3F0A1C32C5000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D3F0A1A72C5000000000001 /* Project object */;
+}
